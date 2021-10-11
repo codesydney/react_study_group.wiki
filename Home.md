@@ -25,3 +25,11 @@ Some keywords to note `className` and `htmlFor`
 A number of concepts shown in the last sample code below (e.g. the use of CSS inline and outside, use of constants, etc)
 
 ![image](https://user-images.githubusercontent.com/7553347/136851233-a4f7a26d-43d5-44ee-9b22-97ee9cab0d37.png)
+
+### Section 4 - Introducing Create React App
+* CRA (Create React App) creates a skeleton / scaffold. Pretty much everything under the hood is prepared for you
+* You can either use npx and npm to run CRA
+* CRA is built on top of "Webpack", JS utility that does a lot of heavy lifting for you in the background
+* Colt talked about conventions (including typical naming conventions)
+* Section 4 is scheduled to be concluded on Sunday. I might attempt to build a small React app first as the next section is scheduled for Monday anyway. :blush:
+
