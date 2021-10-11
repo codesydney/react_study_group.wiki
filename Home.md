@@ -8,12 +8,20 @@
 
 ![image](https://user-images.githubusercontent.com/7553347/136850976-9f6e7bf5-3208-4bf5-bcf4-340ed94ab2c5.png)
 
-### Section 1 - A Taste of React
-* React is component-based. Components are the building blocks of React. Each component renders itself.
-* Two ways to write components (Class or Function). Colt said Class is more powerful to use as Function cannot handle State and Lifecycle methods. Functions are for simpler components but Colt also said using Functions with Hooks can be as powerful as using Class but that is for a more advanced topic. I guess Colt wants us to get exposed to using Class first so we will be ready to maintain legacy apps in the future. :smile:
-* Colt's simple app below shows how it all connects.
+### Section 2 - Introducing JSX
+* JSX is more of like a syntactic sugar. As colt says, just an 'illusion' of an HTML.
+* As we know now, JSX is being transpiled by Babel. Screenshot on the left shows JSX translation to React.createElement.
+* Standard React structure is there will be one component per file and the 'App' component glues them together. See below.
 
-![image](https://user-images.githubusercontent.com/7553347/136850976-9f6e7bf5-3208-4bf5-bcf4-340ed94ab2c5.png)
+![image](https://user-images.githubusercontent.com/7553347/136851100-5402eb84-e633-45e9-8264-2e91bf85bdc2.png)
+![image](https://user-images.githubusercontent.com/7553347/136851111-c804ba84-ee14-4784-a9ca-7b1e2f80ea08.png)
 
+### Section 3 - Props and More
+Properties (i.e. Props) is used to dynamically pass attributes to the component.
+Colt mentioned that using map is pretty common to traverse through array values `{hobbies.map(h => <li>{h}</li>)}`
+Props are immutable
+`defaultProps` is used as default value placeholder
+Some keywords to note `className` and `htmlFor`
+A number of concepts shown in the last sample code below (e.g. the use of CSS inline and outside, use of constants, etc)
 
-
+![image](https://user-images.githubusercontent.com/7553347/136851233-a4f7a26d-43d5-44ee-9b22-97ee9cab0d37.png)
