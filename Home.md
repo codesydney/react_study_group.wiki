@@ -17,12 +17,12 @@
 ![image](https://user-images.githubusercontent.com/7553347/136851111-c804ba84-ee14-4784-a9ca-7b1e2f80ea08.png)
 
 ### Section 3 - Props and More
-Properties (i.e. Props) is used to dynamically pass attributes to the component.
-Colt mentioned that using map is pretty common to traverse through array values `{hobbies.map(h => <li>{h}</li>)}`
-Props are immutable
-`defaultProps` is used as default value placeholder
-Some keywords to note `className` and `htmlFor`
-A number of concepts shown in the last sample code below (e.g. the use of CSS inline and outside, use of constants, etc)
+* Properties (i.e. Props) is used to dynamically pass attributes to the component.
+* Colt mentioned that using map is pretty common to traverse through array values `{hobbies.map(h => <li>{h}</li>)}`
+* Props are immutable
+* `defaultProps` is used as default value placeholder
+* Some keywords to note `className` and `htmlFor`
+* A number of concepts shown in the last sample code below (e.g. the use of CSS inline and outside, use of constants, etc)
 
 ![image](https://user-images.githubusercontent.com/7553347/136851233-a4f7a26d-43d5-44ee-9b22-97ee9cab0d37.png)
 
