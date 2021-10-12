@@ -33,7 +33,7 @@
 * Colt talked about conventions (including typical naming conventions)
 * Section 4 is scheduled to be concluded on Sunday. I might attempt to build a small React app first as the next section is scheduled for Monday anyway. :blush:
 
-###(Key Takeaways) Section 5 - Pokedex Project
+### (Key Takeaways) Section 5 - Pokedex Project
 * I think this project showcases React's "Russian Doll" approach in assembling components. See image below.
 * Perfect initial project for beginners (minus the use of some advance JS methods/functions :sweat_smile:).
 * I like how the props are passed on from parent component to child component. Good examples of usage of props as well.
