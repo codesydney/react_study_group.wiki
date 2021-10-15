@@ -40,3 +40,14 @@
 
 ![image](https://user-images.githubusercontent.com/7553347/136953887-d2db7d8b-3f8c-4739-81e6-a3c152fa8576.png)
 
+### Section 6 - Introducing State
+* State is an instance attribute on a component
+* State is always a POJO (Plain Old JavaScript Object). It keeps track of key-value pairs
+* State keeps track of two things (UI logic and business logic)
+* State always has a constructor function
+* setState is just “requesting” React to change the state (i.e. asynchonous) as React controls the change of state and every change of state re-renders the component
+* State is POJO/Mutable/stores changing component data while Props is POJO/Immutable/stores component configuration
+* State as Props - Downward Data Flow – Parent components are more stateful that child components
+* In the constructor, we use bind to set the context. Colt recommends to do the binding inside the constructor like what is shown in the code snippet below as there are other ways to do the binding
+
+![image](https://user-images.githubusercontent.com/7553347/137477518-895018be-1704-4a39-ae6b-ae78ed8c11a6.png)
