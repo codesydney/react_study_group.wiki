@@ -51,3 +51,16 @@
 * In the constructor, we use bind to set the context. Colt recommends to do the binding inside the constructor like what is shown in the code snippet below as there are other ways to do the binding
 
 ![image](https://user-images.githubusercontent.com/7553347/137477518-895018be-1704-4a39-ae6b-ae78ed8c11a6.png)
+
+### Section 7 - React State Dice Exercise
+As the section title implies, it is more of a short exercise to practice state handling. I guess my key takeaway here is Colt's thought process in solving the problem. His approach is very methodical and incremental. I find that it is always easier to tackle a coding problem when you break them down into separate smaller scope of work. Below is what I noticed from his problem solving steps.
+1. Colt started from just making sure some displays work from the bottom-most component (e.g. Die.js in this case).
+2. Colt then check if props are transferring the face of the die from the calling component to the called component.
+4. Colt then prepared a RollDice.js parent component to manage state and pass faces of the die to Die.js.
+5. He then set the initial state values of the two die faces.
+6. He then added logic (inside RollDice.js) to dynamically change faces.
+5. Colt placed a button which will change the state which then triggers re-rendering of components. Stateful parents passing down its state as props is a very common pattern in React.
+7. Colt then added click roll() function inside RollDice.js.
+9. CSS and animation added.
+
+![rolldice](https://user-images.githubusercontent.com/7553347/137604626-16e70ea6-098a-4122-b8de-0d420d4d4b23.gif)
