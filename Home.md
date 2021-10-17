@@ -64,5 +64,5 @@ As the section title implies, it is more of a short exercise to practice state h
 9. CSS and animation added. 
 <br/>
 I guess the message here is to try to break down your problem into smaller incremental and manageable units of work. It will put more control for you to solve the problem one step at a time not to mention that you can always start from the last successful completed mini milestone instead of starting from the very beginning in case something went wrong at a later part.
-<br/>
+
 ![rolldice](https://user-images.githubusercontent.com/7553347/137604626-16e70ea6-098a-4122-b8de-0d420d4d4b23.gif)
