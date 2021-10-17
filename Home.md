@@ -54,7 +54,7 @@
 
 ### Section 7 - React State Dice Exercise
 As the section title implies, it is more of a short exercise to practice state handling. I guess my key takeaway here is Colt's thought process in solving the problem. His approach is very methodical and incremental. I find that it is always easier to tackle a coding problem when you break them down into separate smaller scope of work. Below is what I noticed from his problem solving steps.
-1. Colt started from just making sure some basic displays (eg. <h1></h1>) work from the bottom-most component (e.g. Die.js in this case).
+1. Colt started from just making sure some basic displays (eg. h1 header) work from the bottom-most component (e.g. Die.js in this case).
 2. Colt then check if props are transferring the face of the die from the calling component to the called component.
 4. Colt then prepared a RollDice.js parent component to manage state and pass faces of the die to Die.js.
 5. He then set the initial state values of the two die faces.
