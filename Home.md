@@ -54,7 +54,7 @@
 
 ### Section 7 - React State Dice Exercise
 As the section title implies, it is more of a short exercise to practice state handling. I guess my key takeaway here is Colt's thought process in solving the problem. His approach is very methodical and incremental. I find that it is always easier to tackle a coding problem when you break them down into separate smaller scope of work. Below is what I noticed from his problem solving steps.
-1. Colt started from just making sure some displays work from the bottom-most component (e.g. Die.js in this case).
+1. Colt started from just making sure some basic displays (eg. <h1></h1>) work from the bottom-most component (e.g. Die.js in this case).
 2. Colt then check if props are transferring the face of the die from the calling component to the called component.
 4. Colt then prepared a RollDice.js parent component to manage state and pass faces of the die to Die.js.
 5. He then set the initial state values of the two die faces.
@@ -62,7 +62,6 @@ As the section title implies, it is more of a short exercise to practice state h
 5. Colt placed a button which will change the state which then triggers re-rendering of components. Stateful parents passing down its state as props is a very common pattern in React.
 7. Colt then added click roll() function inside RollDice.js.
 9. CSS and animation added.
-
-I guess the message here is to try to break down your problem into smaller incremental and manageable units of work. It will put more control for you to solve the problem not to mention that you can always start from the last successful completed mini milestone instead of starting from the very beginning.
+I guess the message here is to try to break down your problem into smaller incremental and manageable units of work. It will put more control for you to solve the problem one step at a time not to mention that you can always start from the last successful completed mini milestone instead of starting from the very beginning in case something went wrong at a later part.
 
 ![rolldice](https://user-images.githubusercontent.com/7553347/137604626-16e70ea6-098a-4122-b8de-0d420d4d4b23.gif)
