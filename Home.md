@@ -61,7 +61,8 @@ As the section title implies, it is more of a short exercise to practice state h
 6. He then added logic (inside RollDice.js) to dynamically change faces.
 5. Colt placed a button which will change the state which then triggers re-rendering of components. Stateful parents passing down its state as props is a very common pattern in React.
 7. Colt then added click roll() function inside RollDice.js.
-9. CSS and animation added.
+9. CSS and animation added. 
+<br/>
 I guess the message here is to try to break down your problem into smaller incremental and manageable units of work. It will put more control for you to solve the problem one step at a time not to mention that you can always start from the last successful completed mini milestone instead of starting from the very beginning in case something went wrong at a later part.
 
 ![rolldice](https://user-images.githubusercontent.com/7553347/137604626-16e70ea6-098a-4122-b8de-0d420d4d4b23.gif)
