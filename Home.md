@@ -80,3 +80,12 @@ I guess the message here is to try to break down your problem into smaller incre
 >       - "if x is already captured by some other valye y in state or props, derive it from there instead"  <br/>
 >       - "State should live on the parent" <br/>
 * Colt's approach of designing components starts with identifying Props, State and Events which I guess can be challenging at times especially for bigger applications.
+
+
+*** Section 9 - State Exercises
+* Colt has done a couple of exercises regarding state, Coin Flipper which I showed above and Color Boxes. In those exercises, Colt has exhibited the same code pattern as follows:
+* Using defaultProps
+* Using constructor (with method binding)
+* Using functional setState (including helper functions) with "callback form" in setState()
+* Using "handler" which apparently one of Colt's favourite pattern. event handlers just call another method
+* Passing State as Props
