@@ -79,4 +79,4 @@ I guess the message here is to try to break down your problem into smaller incre
 > 	- "if x changes, it is a state else it is is a prop" <br/>
 >       - "if x is already captured by some other valye y in state or props, derive it from there instead"  <br/>
 >       - "State should live on the parent" <br/>
-* I like Colt's approach of designing components which starts with identifying Props, State and Events
+* Colt's approach of designing components starts with identifying Props, State and Events which I guess can be challenging at times especially for bigger applications.
