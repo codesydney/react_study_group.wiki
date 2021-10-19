@@ -66,3 +66,17 @@ As the section title implies, it is more of a short exercise to practice state h
 I guess the message here is to try to break down your problem into smaller incremental and manageable units of work. It will put more control for you to solve the problem one step at a time not to mention that you can always start from the last successful completed mini milestone instead of starting from the very beginning in case something went wrong at a later part.
 
 ![rolldice](https://user-images.githubusercontent.com/7553347/137604626-16e70ea6-098a-4122-b8de-0d420d4d4b23.gif)
+
+### Section 8 - React State Patterns
+* setState() is asynchronous - risky to assume previous call is finished when you call it.
+* If a call to setState() depends on current state, use "callback form"
+* "callback form" - passing the current state as a parameter and return an object representing the new state
+* Abstracting state update using "functional setState" - describe your state updates as separate functions
+* Immutable state updates - make a new copy of the data structure in question using map and use pure functions such as .map, .filter and .reduce and the ...spread operator
+* The safest way to update state is to make a copy of it and then call this.setState with the new copy
+* Designing state, rules of thumb
+> 	- "minimize your state - put as little data in state as possible" <br/>
+> 	- "if x changes, it is a state else it is is a prop" <br/>
+>       - "if x is already captured by some other valye y in state or props, derive it from there instead"  <br/>
+>       - "State should live on the parent" <br/>
+* I like Colt's approach of designing components which starts with identifying Props, State and Events
