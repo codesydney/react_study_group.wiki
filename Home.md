@@ -82,7 +82,7 @@ I guess the message here is to try to break down your problem into smaller incre
 * Colt's approach of designing components starts with identifying Props, State and Events which I guess can be challenging at times especially for bigger applications.
 
 
-*** Section 9 - State Exercises
+### Section 9 - State Exercises
 * Colt has done a couple of exercises regarding state, Coin Flipper which I showed above and Color Boxes. In those exercises, Colt has exhibited the same code pattern as follows:
 * Using defaultProps
 * Using constructor (with method binding)
