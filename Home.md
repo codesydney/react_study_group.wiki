@@ -89,3 +89,13 @@ I guess the message here is to try to break down your problem into smaller incre
 * Using functional setState (including helper functions) with "callback form" in setState()
 * Using "handler" which apparently one of Colt's favourite pattern. event handlers just call another method
 * Passing State as Props
+
+### Section 10 - The World of React Events
+* Event handlers are attached to HTML elements in React
+* React supported events can be found here -> https://reactjs.org/docs/events.html#supported-events
+* Without the binding method, you will lose the 'this' context when you pass a function as a handler
+* Colt prefers binding within the constructor. This way, you only bind once and it is more performant
+* Some use the experimental arrow function/callback (i.e. 'public class fields syntax)
+* Passing functions to child components as a prop
+* Naming convention: action/handleAction (e.g. toggle/handleToggle)
+* "key" prop helps React to keep track of changes. Typically, application key is used. It is also noted not to use arrary index as key unless your data will not change. Some handy ready-made keys can be used instead like shortid or uuid.
