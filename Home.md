@@ -104,3 +104,4 @@ I guess the message here is to try to break down your problem into smaller incre
 * This exercise is a good refresher of the use of props, state, events. I must say that the 'this' keyword is everywhere in the code. I wonder if more modern way of coding React will eliminate the use of the 'this' keyword. :sweat_smile:
 * The React Developer Tool Chrome plugin is quite helpful and it already group the display by props, state, etc.
 * I must say his JS syntax is a bit advanced for me but at least I can still understand what he is trying to do. :sweat_smile: Still need to brush up my JS skills.
+![image](https://user-images.githubusercontent.com/7553347/139658719-c7f131aa-f1ea-49c3-b9e4-0a7e66807958.png)
