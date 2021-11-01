@@ -99,3 +99,8 @@ I guess the message here is to try to break down your problem into smaller incre
 * Passing functions to child components as a prop
 * Naming convention: action/handleAction (e.g. toggle/handleToggle)
 * "key" prop helps React to keep track of changes. Typically, application key is used. It is also noted not to use arrary index as key unless your data will not change. Some handy ready-made keys can be used instead like shortid or uuid.
+
+### Section 11 - Hangman Exercise
+* This exercise is a good refresher of the use of props, state, events. I must say that the 'this' keyword is everywhere in the code. I wonder if more modern way of coding React will eliminate the use of the 'this' keyword. :sweat_smile:
+* The React Developer Tool Chrome plugin is quite helpful and it already group the display by props, state, etc.
+* I must say his JS syntax is a bit advanced for me but at least I can still understand what he is trying to do. :sweat_smile: Still need to brush up my JS skills.
