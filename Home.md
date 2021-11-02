@@ -105,3 +105,9 @@ I guess the message here is to try to break down your problem into smaller incre
 * The React Developer Tool Chrome plugin is quite helpful and it already group the display by props, state, etc.
 * I must say his JS syntax is a bit advanced for me but at least I can still understand what he is trying to do. :sweat_smile: Still need to brush up my JS skills.
 ![image](https://user-images.githubusercontent.com/7553347/139658719-c7f131aa-f1ea-49c3-b9e4-0a7e66807958.png)
+
+### Section 12 - Lights Out Game
+* Just another practice work involving props, state, events.
+* I think significant part of the lesson is really around developing the logic of the game but the React side of things remains the same as what we learned previously.
+![lightsout](https://user-images.githubusercontent.com/7553347/139842541-a1353a9d-8e41-4b89-9bc0-8fe3f102121d.gif)
+
