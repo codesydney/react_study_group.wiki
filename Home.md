@@ -112,7 +112,7 @@ I guess the message here is to try to break down your problem into smaller incre
 ![lightsout](https://user-images.githubusercontent.com/7553347/139842541-a1353a9d-8e41-4b89-9bc0-8fe3f102121d.gif)
 
 ### Section 13 - Forms in React
-* Controlled Components - Capturing form field contents on the fly (while fields are populated). Typically, only when clicking 'submit' button that data on the fields are captured. 
+* Controlled Components - Capturing form field contents on the fly (while fields are populated). In typical form implementation, only when clicking 'submit' button that data on the fields are captured. 
 * Using 'computed property names' can help reduce duplications of onChange handles. 
 * Colt has also shown the technique of passing data up to a parent component.
 
