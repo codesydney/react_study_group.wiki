@@ -189,56 +189,50 @@ export default NewBoxForm;
 
 ### [Detour] Taken from Pluralsight Course c/o Samer Buna
 * Hello Guys, I made a quick detour from Colt's lesson today and used one of Pluralsight's course at work instead. Just to get a heads up of what to expect when using the modern way of doing React.
-Below lesson is quite interesting. The author compared normal HTML rendering vs React's rendering. He mentioned that even though it involves more work to render in React using JS objects, it is a lot more efficient in rendering elements. Notice in the screenshot below how the HTML rendering refreshes the "entire" <div> compared to React which just refreshes the timestamp (i.e. <pre>) element. React computes the difference between the previous virtual DOM and just renders the affected element in the actual DOM which I believe is highly efficient and a cornerstone in developing single page applications.
+Below lesson is quite interesting. The author compared normal HTML rendering vs React's rendering. He mentioned that even though it involves more work to render in React using JS objects, it is a lot more efficient in rendering elements. Notice in the screenshot below how the HTML rendering refreshes the entire div compared to React which just refreshes the timestamp (i.e. pre) element. React computes the difference between the previous virtual DOM and just renders the affected element in the actual DOM which I believe is highly efficient and a cornerstone in developing single page applications.
 ![VDOM](https://user-images.githubusercontent.com/7553347/141658745-4de5cf71-5d56-49fa-b063-c5ef66ba3bd4.gif)
 
 * I must say the new method seems to be way much easier to absorb. :blush: It is also ended up as much more readable. See below.
 ![fx](https://user-images.githubusercontent.com/7553347/141658774-c17a5e19-0296-4e89-825e-ce6a47ad9b28.gif)
 
 * Morning guys, Another quick break from Colt's lessons. Got the below common JS constructs used in React from the other lesson.
-`Block Scope
- always use let 
-
-Function Scope
-  var within scope
-
-
-1. Const 
-const numbers = [2, 4, 6];
-
-2. Arrow function 
-const Y = () => {}
-const square1 = (a) => {
-  return a * a
-};
-[1,2,3,4].map(a => a * a)
-
-3. Object literals
-const obj = {
-   p1: 10,
-   p2: 20,
-   f1() {},
-   f2(): () => {},
-   [mystery]: 42
-};
-
-4. Destructuring and Rest/Spread
-const circleArea = ({radius})  => 
-   (PI * radius * radius).toFixed(2);
-const [first, ...restOfItems] = [10, 20, 30, 40]
-const [counter, setCounter] = useState(0);  
-
-5. Template strings - using backtick characters
-const html = `
-    <div>
-	${Math.random()}
-    </div>
-`;
-
-6. Promise and Async/Await
-const fetchData = async () => {
-  const resp = await fetch (https://api.github.com');
-  const data = await rep json();
-  console.log (data)
-};
 `
+1. Const <br/>
+const numbers = [2, 4, 6];<br/>
+
+2. Arrow function <br/>
+const Y = () => {}<br/>
+const square1 = (a) => {<br/>
+  return a * a<br/>
+};<br/>
+[1,2,3,4].map(a => a * a)<br/>
+
+3. Object literals<br/>
+const obj = {<br/>
+   p1: 10,<br/>
+   p2: 20,<br/>
+   f1() {},<br/>
+   f2(): () => {},<br/>
+   [mystery]: 42<br/>
+};<br/>
+
+4. Destructuring and Rest/Spread<br/>
+const circleArea = ({radius})  => <br/>
+   (PI * radius * radius).toFixed(2);<br/>
+const [first, ...restOfItems] = [10, 20, 30, 40]<br/>
+const [counter, setCounter] = useState(0);  <br/>
+
+5. Template strings - using backtick characters<br/>
+const html = `<br/>
+    <div><br/>
+	${Math.random()}<br/>
+    </div><br/>
+`;<br/>
+
+6. Promise and Async/Await<br/>
+const fetchData = async () => {<br/>
+  const resp = await fetch (https://api.github.com');<br/>
+  const data = await rep json();<br/>
+  console.log (data)<br/>
+};<br/>
+`<br/>
