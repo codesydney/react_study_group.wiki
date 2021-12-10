@@ -241,3 +241,9 @@ const fetchData = async () => {<br/>
 Morning guys, It appears these lifecycle methods are powerful tools to have more control of your React project. The below diagram has the respective link to the official documentation of each method. I can just imagine its usefulness when your application becomes too complex. I think you can build a React app without explicitly using them but it appears you will have more granular control of the app if you use them. :blush:
 https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
 ![image](https://user-images.githubusercontent.com/7553347/143117727-965b6713-c184-4f7e-a0bf-2339b34f589e.png)
+
+### Section 32 - Introducing React Hooks
+![image](https://user-images.githubusercontent.com/7553347/145653084-c23c3c1d-13ae-45dc-b95f-dae9f0fab32b.png)
+It appears the real benefit of using hooks is code reusability (i.e. stateful logic can be shared between components) as shown in the example below where toggling a state is written in a separate component and can be imported and used in any component of the app.
+![image](https://user-images.githubusercontent.com/7553347/145653094-99e87c29-3e27-4404-a71a-71ec1eef9452.png)
+
