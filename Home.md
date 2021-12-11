@@ -257,4 +257,4 @@ Another example of custom hook which can be quite handy when dealing with forms 
 ![image](https://user-images.githubusercontent.com/7553347/145674981-63765dc0-d500-4522-93e1-6392b82f751b.png)
 <br/>
 React lifecycle methods only works in class-based components so we use useEffect (combined componentDidMount, componentDidUpdate and componentWillUnmount) when using hooks, useEffect runs after every render.
-![image](https://user-images.githubusercontent.com/7553347/145674992-a03f3daa-00eb-4449-89cb-4605c6b32022.png)
+![image](https://user-images.githubusercontent.com/7553347/145675021-bba1158e-6187-41a2-9073-2dea6e4eb8b6.png)
