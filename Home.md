@@ -247,4 +247,13 @@ I must say it is a lot cleaner than using Classes/Constructors/This.
 ![image](https://user-images.githubusercontent.com/7553347/145653084-c23c3c1d-13ae-45dc-b95f-dae9f0fab32b.png)
 It appears the real benefit of using hooks is code reusability (i.e. stateful logic can be shared between components) as shown in the example below where toggling a state is written in a separate component and can be imported and used in any component of the app.
 ![image](https://user-images.githubusercontent.com/7553347/145653094-99e87c29-3e27-4404-a71a-71ec1eef9452.png)
-
+Another example of custom hook which can be quite handy when dealing with forms as forms normally follow the usual steps below when handling form fields.
+1. Initial set state 
+2. Handle change
+3. Pass in the handle change
+4. Assign the value
+5. Reset the value
+![image](https://user-images.githubusercontent.com/7553347/145674980-ea768e76-c75e-4297-bb63-fa1bc42cc6f5.png)
+![image](https://user-images.githubusercontent.com/7553347/145674981-63765dc0-d500-4522-93e1-6392b82f751b.png)
+React lifecycle methods only works in class-based components so we use useEffect (combined componentDidMount, componentDidUpdate and componentWillUnmount) when using hooks, useEffect runs after every render.
+![image](https://user-images.githubusercontent.com/7553347/145674992-a03f3daa-00eb-4449-89cb-4605c6b32022.png)
